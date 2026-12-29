@@ -40,4 +40,8 @@ Every color and drawing is a variable that starts with `--bd-`. For example, thi
 
 ## Credits
 
-Most small icons come from [Lucide](https://lucide.dev) (ISC License; some derived from Feather, MIT License). See `LICENSE`.
+Most small icons come from [Lucide](https://lucide.dev) (ISC License; some derived from Feather, MIT License). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## License
+
+[MIT](LICENSE)
